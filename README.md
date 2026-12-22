@@ -48,6 +48,7 @@ where there is network; after that the app opens and works offline.
 
 ## Changing the app later
 Edit the file on GitHub (or upload the new one), then raise `VERSION` in `sw.js` (e.g. `rbh-1` → `rbh-2`).
+
 Phones show **A new version of the app is ready → Reload** the next time they open it with network.
 
 ## LIVE
